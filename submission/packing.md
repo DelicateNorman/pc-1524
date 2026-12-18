@@ -1,6 +1,6 @@
 # Meeting probability on the original torus
 
-Set $t=2c H(N)$ in continuous time with the row-specific $H$ from the theorem. Now $K D(t)/\log N$ tends to $2Kc$ for the first two rows and to $K(2c)^{d/(d+1/3)}$ for the third. Choose $c>0$ giving a limit below $1/4$. Place disjoint cubes of radius $r=\lceil(2de+2)t\rceil$ separated by two sites. There are at least $c_d N/(r+2)^d$ of them. At each center ask that the backward exploration stop before reaching the boundary and the two results disagree. This is an event of the clocks, starts and bonds of just that cube. It has probability at least
+Set $t=2c H(N)$ in continuous time with the row-specific $H$ from the theorem. Now $K D(t)/\log N$ equals $K (2c)^{d/(d+\alpha)}$. Choose $c>0$ giving a limit below $1/4$. Place disjoint cubes of radius $r=\lceil(2de+2)t\rceil$ separated by two sites. There are at least $c_d N/(r+2)^d$ of them. At each center ask that the backward exploration stop before reaching the boundary and the two results disagree. This is an event of the clocks, starts and bonds of just that cube. It has probability at least
 $$
  p(t)-e^{-2t}\ge \tfrac12\exp[-K D(t)]
 $$

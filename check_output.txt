@@ -25,3 +25,13 @@ triangle -1 time 1 p(full disagreement) [0.594089340 +/- 9.72e-11] TV on resampl
 triangle -1 time 3 p(full disagreement) [0.267308751 +/- 2.23e-10] TV on resampling [3.68154725e-5 +/- 4.29e-14]
 triangle 1 time 1 p(full disagreement) [0.608757502 +/- 1.49e-10] TV on resampling [0.218984171 +/- 2.45e-10]
 triangle 1 time 3 p(full disagreement) [0.406928452 +/- 4.56e-10] TV on resampling [0.0254102668 +/- 2.92e-11]
+
+Revision checks (the preceding jump.py also concerns this version; the other early scripts cover the first proof).
+
+contacts.py
+r 2 complement pairs 104 {'consistent': 25518, 'one-sided': 610, 'insertions': 6060} controls {'internal only': 9700, 'both sets revealed': 3184, 'unrecolored': 5886, 'no factor 2': 6060}
+r 5 complement pairs 104 {'consistent': 25518, 'one-sided': 610, 'insertions': 6060} controls {'internal only': 9700, 'both sets revealed': 4278, 'unrecolored': 5886, 'no factor 2': 6060}
+
+anchors.py
+strip 40960 successes 2234 moving anchors 58880 single-contribution bound violated 12288
+grid margins, overlaps and powers passed

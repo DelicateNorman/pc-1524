@@ -2,16 +2,11 @@
 
 In continuous time use rate-one clocks at every site. Let $p(t)$ denote the annealed one-site disagreement probability on the infinite lattice at time $t$, with the two fair starts. The marks in the preceding sections are auxiliary equilibrium variables, not the uniforms of this dynamics.
 
-In the three rows of the theorem respectively put
+In every row put $D(t)=t^{d/(d+\alpha)}$. We claim that for some finite $K$ and all sufficiently large $t$,
 $$
- D(t)=\frac{t}{\log t},\qquad \frac{t}{(\log t)^d},\qquad
- t^{d/(d+1/3)}.
+ p(t)\ge e^{-K D(t)}. \tag{7}
 $$
-We claim that for some finite $K$ and all sufficiently large $t$,
-$$
- p(t)\ge e^{-K D(t)}. \tag{6}
-$$
-We give the details because the growing box and the last row's rare event require keeping costs exponential in its volume. The strategy and the estimates leading to (8) below are adapted from [Titov, §§2–5](https://github.com/DTitovAI/physics-commons-research/blob/c4c441fea21ee02b725a182aa7d97621f8ec8af8/pc-1524-spin-glass-coalescence/proof.md).
+We need to keep costs exponential in the volume of a growing box. The strategy and the estimates leading to (9) below are adapted from [Titov, §§2–5](https://github.com/DTitovAI/physics-commons-research/blob/c4c441fea21ee02b725a182aa7d97621f8ec8af8/pc-1524-spin-glass-coalescence/proof.md).
 
 Suppose $p(t)<e^{-K D(t)}$ at arbitrarily large times, with $K$ a fixed sufficiently large number to be chosen. The probability of a backward path of length at least $r$ from one site is at most
 $$
@@ -36,7 +31,7 @@ Partition the extra interval into small pieces of length $h$. A single extra upd
 Differentiation of the law at time $t$ therefore gives $\|\dot\mu\|_1\le6n\varepsilon$. Set $w=\sqrt{\mu/\pi}$. Since $\mu(x)\ge 2^{-n}e^{-nt}$ by no attempts and $\pi(x)\ge2^{-n}e^{-2d\beta n}$,
 $$
  4\mathcal E(w,w)\le -\frac{d}{dt}D(\mu\Vert\pi)
- \le6n^2(t+\log 2+2d\beta)\varepsilon . \tag{7}
+ \le6n^2(t+\log 2+2d\beta)\varepsilon . \tag{8}
 $$
 The first inequality follows by detailed balance and $(a-b)(\log a-\log b)\ge4(\sqrt a-\sqrt b)^2$ applied per jump; the second uses $\sum_x\dot\mu(x)=0$.
 
@@ -54,6 +49,6 @@ The two expressions integrate $F(x)F(y)$ against the geometric and arithmetic sy
 For $V=\mu(F^2)>0$ the spectral theorem and Jensen's inequality now give
 $$
  V\exp\{-t\mathcal E(wF,wF)/V\}
- \le\langle wF,P_t(wF)\rangle_\pi\le e^{-KD(t)/3}. \tag{8}
+ \le\langle wF,P_t(wF)\rangle_\pi\le e^{-KD(t)/3}. \tag{9}
 $$
 The upper estimate absorbs polynomial prefactors. It applies uniformly to the block tests used here; these may be chosen after fixing the environment and $\mu$.

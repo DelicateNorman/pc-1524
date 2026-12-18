@@ -9,3 +9,12 @@
 {"minute_utc":"2026-12-18T01:09Z","check":"Diagnose generic interval power","excerpt":"entropy nan [0.02568145186916032963456245197525278250582471651 +/- 4.58e-48]"}
 {"minute_utc":"2026-12-18T01:10Z","check":"jump.py after explicit interval products","excerpt":"triangle 1 time 3 p(full disagreement) [0.406928452 +/- 4.56e-10] TV on resampling [0.0254102668 +/- 2.92e-11]"}
 {"minute_utc":"2026-12-18T01:15Z","check":"pressure.py","excerpt":"all 72 coefficients for spin and bond sums agree; four derivative comparisons and factor-two controls passed"}
+{"minute_utc":"2026-12-18T01:26Z","check":"Couronné and Messikh, §4","excerpt":"Proposition 8."}
+{"minute_utc":"2026-12-18T01:27Z","check":"OpenAlex / planar and three-dimensional searches","excerpt":"Polynomial one-arm decay for the critical Ising model in dimension three"}
+{"minute_utc":"2026-12-18T01:28Z","check":"Pei §§3–5","excerpt":"Lemma 3.1. In this setting:"}
+{"minute_utc":"2026-12-18T01:30Z","check":"Duminil-Copin and Tassion §2","excerpt":"Lemma 2.7 (Modified Simon’s inequality)."}
+{"minute_utc":"2026-12-18T01:30Z","check":"Duminil-Copin, Hongler and Nolin","excerpt":"Theorem 1"}
+{"minute_utc":"2026-12-18T01:34Z","check":"First contacts.py run, counting only interior contacts in the stopped counts","excerpt":"AssertionError"}
+{"minute_utc":"2026-12-18T01:34Z","check":"contacts.py with separate contact conventions; condition on both reached sets in negative control","excerpt":"r 2 complement pairs 104 {'consistent': 25518, 'one-sided': 610, 'insertions': 6060} controls {'internal only': 9700, 'both sets revealed': 3184, 'unrecolored': 5886, 'no factor 2': 6060}"}
+{"minute_utc":"2026-12-18T01:35Z","check":"anchors.py","excerpt":"strip 40960 successes 2234 moving anchors 58880 single-contribution bound violated 12288"}
+{"minute_utc":"2026-12-18T01:36Z","check":"Final PDF, last page horizontal extent in points (page width 595.276)","excerpt":"10 53.46 543.160463"}
