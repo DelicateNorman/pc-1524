@@ -1,0 +1,27 @@
+Author tests on finite graphs. Not an official checker or proof of the asymptotics.
+Python 3.12.3, python-flint 0.9.0, assertions on.
+
+edges.py
+r 2 signed -6/19 free ladder 27/187 free path 1/9
+KL marks [0.01693027681 +/- 4.42e-12] spins [0.1902757300 +/- 4.29e-11]
+r 3 signed -33/62 free ladder 28/73 free path 1/4
+KL marks [0.1687932009 +/- 2.97e-11] spins [0.6152967121 +/- 1.89e-12]
+r 5 signed -540/773 free ladder 756/1081 free path 4/9
+KL marks [0.7545175033 +/- 4.37e-11] spins [1.489820067 +/- 4.44e-10]
+r 11 signed -33825/40046 free ladder 99900/107281 free path 25/36
+KL marks [2.355898379 +/- 8.80e-11] spins [3.276333465 +/- 5.38e-11]
+
+pressure.py
+all 72 coefficients for spin and bond sums agree; four derivative comparisons and factor-two controls passed
+
+majority.py
+exact inverse checks 1360 wrong mark parameters detected 16
+planar cross 3 3 tested 4096 without horizontal crossing 1344
+planar cross 4 3 tested 131072 without horizontal crossing 65536
+line constants passed; coarse 3/10 fails the proposed 1/10 test
+
+jump.py
+triangle -1 time 1 p(full disagreement) [0.594089340 +/- 9.72e-11] TV on resampling [0.0127345245 +/- 4.88e-11]
+triangle -1 time 3 p(full disagreement) [0.267308751 +/- 2.23e-10] TV on resampling [3.68154725e-5 +/- 4.29e-14]
+triangle 1 time 1 p(full disagreement) [0.608757502 +/- 1.49e-10] TV on resampling [0.218984171 +/- 2.45e-10]
+triangle 1 time 3 p(full disagreement) [0.406928452 +/- 4.56e-10] TV on resampling [0.0254102668 +/- 2.92e-11]

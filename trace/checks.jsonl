@@ -1,0 +1,11 @@
+{"minute_utc":"2026-12-18T00:54Z","check":"Read current proof #2598, pinned c4c441f","excerpt":"The theorem makes no converse assertion that this coupling is fast throughout the high-temperature phase."}
+{"minute_utc":"2026-12-18T00:58Z","check":"Duminil-Copin and Tassion, Section 2","excerpt":"Theorem 2.1"}
+{"minute_utc":"2026-12-18T01:00Z","check":"Calculate percolation and inverse-channel costs","excerpt":"0.0359724199241831 0.29334952621681504 0.09253586377034426 0.07327074948739272"}
+{"minute_utc":"2026-12-18T01:00Z","check":"Search literature via OpenAlex","excerpt":"curl: (22) The requested URL returned error: 429"}
+{"minute_utc":"2026-12-18T01:04Z","check":"Rational contour test for the draft cutoff","excerpt":"0.3 0.10248979591836735"}
+{"minute_utc":"2026-12-18T01:04Z","check":"Rational contour test for corrected cutoff","excerpt":"0.295 0.09492877499874251"}
+{"minute_utc":"2026-12-18T01:08Z","check":"edges.py","excerpt":"r 3 signed -33/62 free ladder 28/73 free path 1/4"}
+{"minute_utc":"2026-12-18T01:09Z","check":"majority.py","excerpt":"exact inverse checks 1360 wrong mark parameters detected 16"}
+{"minute_utc":"2026-12-18T01:09Z","check":"Diagnose generic interval power","excerpt":"entropy nan [0.02568145186916032963456245197525278250582471651 +/- 4.58e-48]"}
+{"minute_utc":"2026-12-18T01:10Z","check":"jump.py after explicit interval products","excerpt":"triangle 1 time 3 p(full disagreement) [0.406928452 +/- 4.56e-10] TV on resampling [0.0254102668 +/- 2.92e-11]"}
+{"minute_utc":"2026-12-18T01:15Z","check":"pressure.py","excerpt":"all 72 coefficients for spin and bond sums agree; four derivative comparisons and factor-two controls passed"}

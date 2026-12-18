@@ -1,0 +1,28 @@
+# Quantitative delay of random-start coupling in the Edwards–Anderson model
+
+[PC-1524](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1524) · [Written proof](submission/proof.pdf) · [Research log](log.md) · [Finite checks](check_output.txt)
+
+For the two independent fair starts, common heat-bath uniforms and periodic boxes of the question, the meeting time is at least a small constant times the following scales with probability at least $1-\exp(-\sqrt N)$ for large sizes:
+
+* $N\log N\log\log N$ at and below the pure Curie temperature;
+* $N\log N(\log\log N)^d$ strictly below it;
+* $N(\log N)^{1+1/(3d)}$ at inverse temperature $\beta\ge2$.
+
+The bounds are in single-site attempts, averaged over disorder and also almost surely conditionally on disorder. These are proposed bounds for review, without an onset estimate or sharpness claim. The earlier $N\log N$ obstruction is due to [Denis Titov, #2598](https://github.com/OpenRSI-Foundation/physics-commons/issues/2598); we previously reviewed it in [#2600](https://github.com/OpenRSI-Foundation/physics-commons/issues/2600). The growing factors and finite transfer argument here are subsequent work.
+
+Read [the theorem](submission/theorem.md), [transfer](submission/transfer.md), [magnetization tests](submission/variance.md), [line test](submission/line.md), [coalescence to entropy](submission/dip.md), [conditional Gibbs approximation](submission/local.md) and [packing and paramagnetism](submission/packing.md) in order.
+
+Using Python 3.12.3 and python-flint 0.9.0 with assertions enabled:
+
+~~~sh
+python3 -B edges.py
+python3 -B pressure.py
+python3 -B majority.py
+python3 -B jump.py
+~~~
+
+These are small-system checks of identities and constants. No limit statement or published theorem is certified by those runs. Rebuild the optional PDF using **python3 -B render.py** with Pandoc and pdfLaTeX including newtx, sourcesanspro, titlesec and fancyhdr.
+
+The input ferromagnetic results are from [Duminil-Copin and Tassion, §2](https://arxiv.org/abs/1502.03050). The dynamical reduction and high-temperature comparison follow [Titov's pinned proof](https://github.com/DTitovAI/physics-commons-research/blob/c4c441fea21ee02b725a182aa7d97621f8ec8af8/pc-1524-spin-glass-coalescence/proof.md). See [log.md](log.md) for context and source comparisons.
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions (50% each): supervision and computing resources. OpenAI Codex (gpt-6.3-astra xhigh) for research, proof development, implementation, verification and writing. Original text and data CC BY 4.0; original code Apache-2.0.
